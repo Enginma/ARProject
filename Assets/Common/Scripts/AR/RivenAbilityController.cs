@@ -6,7 +6,7 @@ namespace ARProject.AR
     // New champions can use TrackedCharacterController directly.
     public class RivenAbilityController : TrackedCharacterController
     {
-        [Header("Riven Q Combo Audio")]
+        [Header("Three-Stage Q Combo Audio")]
         [SerializeField] private AudioClip q2Sound;
         [SerializeField] private AudioClip q3Sound;
         [SerializeField, Min(0.1f)] private float qComboWindow = 1.25f;
