@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Serialization;
@@ -36,6 +37,11 @@ namespace ARProject.AR
         [SerializeField] private AudioClip eSound;
         [SerializeField] private AudioClip rSound;
 
+        [Header("Ultimate Cut-In")]
+        [SerializeField] private GameObject ultimateCutInUI;
+        [SerializeField] private AudioClip ultimateCutInSound;
+        [SerializeField, Min(0.1f)] private float ultimateCutInDuration = 3f;
+
         private ObserverBehaviour observerBehaviour;
         private AudioSource audioSource;
         private bool isCurrentlyTracked;
@@ -48,6 +54,7 @@ namespace ARProject.AR
         private Quaternion characterFacingRotation;
         private Quaternion characterAppliedRotation;
         private bool hasMovementTransform;
+        private Coroutine cutInRoutine;
 
         public bool IsTracked => isCurrentlyTracked;
         public bool IsActiveCharacter => activeCharacter == this;
@@ -92,6 +99,9 @@ namespace ARProject.AR
             audioSource = GetComponent<AudioSource>();
             if (audioSource == null)
                 audioSource = gameObject.AddComponent<AudioSource>();
+
+            if (ultimateCutInUI != null)
+                ultimateCutInUI.SetActive(false);
         }
 
         private Transform CreateMovementRoot(Transform modelTransform)
@@ -137,7 +147,10 @@ namespace ARProject.AR
             else if (Input.GetKeyDown(KeyCode.E))
                 PlayNonComboAbility("E", eSound);
             else if (Input.GetKeyDown(KeyCode.R))
+            {
+                OnUltimateActivated();
                 PlayNonComboAbility("R", rSound);
+            }
         }
 
         private void UpdateMovement()
@@ -217,6 +230,30 @@ namespace ARProject.AR
         protected virtual AudioClip GetQSound(int comboStep)
         {
             return qSound;
+        }
+
+        protected virtual void OnUltimateActivated()
+        {
+            if (ultimateCutInUI == null)
+                return;
+
+            if (cutInRoutine != null)
+                StopCoroutine(cutInRoutine);
+
+            cutInRoutine = StartCoroutine(ShowUltimateCutIn());
+        }
+
+        private IEnumerator ShowUltimateCutIn()
+        {
+            ultimateCutInUI.SetActive(true);
+
+            if (ultimateCutInSound != null && audioSource != null)
+                audioSource.PlayOneShot(ultimateCutInSound);
+
+            yield return new WaitForSeconds(ultimateCutInDuration);
+
+            ultimateCutInUI.SetActive(false);
+            cutInRoutine = null;
         }
 
         private void ResolveAnimator()

@@ -286,8 +286,8 @@ GameObject:
   - component: {fileID: 79134439}
   - component: {fileID: 79134438}
   - component: {fileID: 79134437}
-  - component: {fileID: 79134440}
   - component: {fileID: 79134441}
+  - component: {fileID: 79134442}
   m_Layer: 0
   m_Name: Vi
   m_TagString: Untagged
@@ -365,7 +365,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 79134440}
+  mPreview: {fileID: 79134442}
 --- !u!4 &79134439
 Transform:
   m_ObjectHideFlags: 0
@@ -382,25 +382,6 @@ Transform:
   - {fileID: 759701017}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &79134440
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 79134435}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 79134438}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: vi_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 79134438}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &79134441
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -422,6 +403,28 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: ed357f711e5cb41fc90c2e5d4a210faf, type: 3}
   eSound: {fileID: 8300000, guid: 324d937e61f204c458f0008e5e26aa9e, type: 3}
   rSound: {fileID: 8300000, guid: 667f4b16b663f474fa1d485fc7016237, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
+--- !u!114 &79134442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79134435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 79134438}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: vi_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 79134438}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1001 &148216195
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -748,6 +751,9 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: c6273f5510e25457f85baf645aac6ebf, type: 3}
   eSound: {fileID: 8300000, guid: 6fb4b2c88cd604449953d32011b09d1c, type: 3}
   rSound: {fileID: 8300000, guid: ba7612656dd6a4e4a837940043a5fe07, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
 --- !u!114 &282053992
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -778,8 +784,8 @@ GameObject:
   - component: {fileID: 315014331}
   - component: {fileID: 315014330}
   - component: {fileID: 315014329}
-  - component: {fileID: 315014332}
   - component: {fileID: 315014333}
+  - component: {fileID: 315014334}
   m_Layer: 0
   m_Name: Renekton
   m_TagString: Untagged
@@ -857,7 +863,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 315014332}
+  mPreview: {fileID: 315014334}
 --- !u!4 &315014331
 Transform:
   m_ObjectHideFlags: 0
@@ -874,25 +880,6 @@ Transform:
   - {fileID: 61749603}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &315014332
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 315014327}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 315014330}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: renekton_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 315014330}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &315014333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -914,6 +901,103 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: 65e18288434b1407a8acbef07a981607, type: 3}
   eSound: {fileID: 8300000, guid: 06c87104b120f4ecdb2a3eace8c723ac, type: 3}
   rSound: {fileID: 8300000, guid: ba7102ac18b324af9b91034a5943aa66, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
+--- !u!114 &315014334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 315014327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 315014330}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: renekton_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 315014330}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!1 &324954613
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 324954614}
+  - component: {fileID: 324954616}
+  - component: {fileID: 324954615}
+  m_Layer: 5
+  m_Name: RivenUltimate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &324954614
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324954613}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 476880706}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.525125, y: 0.5}
+  m_AnchoredPosition: {x: -30.25, y: 159.86}
+  m_SizeDelta: {x: 1219.5, y: 400.27}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &324954615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324954613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -5256573236302576650, guid: 07591a09cb6e74f7ebde42f6cda63dbe, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &324954616
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324954613}
+  m_CullTransparentMesh: 1
 --- !u!1 &469071228
 GameObject:
   m_ObjectHideFlags: 0
@@ -1118,6 +1202,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1125296536}
+  - {fileID: 324954614}
+  - {fileID: 606437282}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1125,6 +1211,81 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &606437281
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 606437282}
+  - component: {fileID: 606437284}
+  - component: {fileID: 606437283}
+  m_Layer: 5
+  m_Name: JarvanUltimate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &606437282
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606437281}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 476880706}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.47800002, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5944444}
+  m_AnchoredPosition: {x: -15, y: 125.86}
+  m_SizeDelta: {x: 1220.1147, y: 408.02}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &606437283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606437281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -205170533944630720, guid: c0471787c2b964456999798dd2750e27, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &606437284
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606437281}
+  m_CullTransparentMesh: 1
 --- !u!1001 &663051393
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1292,8 +1453,8 @@ GameObject:
   - component: {fileID: 851495544}
   - component: {fileID: 851495543}
   - component: {fileID: 851495542}
-  - component: {fileID: 851495545}
   - component: {fileID: 851495546}
+  - component: {fileID: 851495547}
   m_Layer: 0
   m_Name: Kennen
   m_TagString: Untagged
@@ -1371,7 +1532,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 851495545}
+  mPreview: {fileID: 851495547}
 --- !u!4 &851495544
 Transform:
   m_ObjectHideFlags: 0
@@ -1388,25 +1549,6 @@ Transform:
   - {fileID: 1229687871}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &851495545
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 851495540}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 851495543}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: kennen_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 851495543}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &851495546
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1428,6 +1570,28 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: b8188a1069a6545a7a16273c645d6e9d, type: 3}
   eSound: {fileID: 8300000, guid: e9d70e1d95bd7458c8908330c07a76ba, type: 3}
   rSound: {fileID: 8300000, guid: 2b2d57c6a3dd44a4aac080f25b567522, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
+--- !u!114 &851495547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851495540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 851495543}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: kennen_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 851495543}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1001 &955709625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1539,6 +1703,9 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: ac38ff2215bbc4c7cb040566b94414a0, type: 3}
   eSound: {fileID: 8300000, guid: fec3084553a90450f8cd0998bbce4241, type: 3}
   rSound: {fileID: 8300000, guid: 2ac1068e9e78541998a1a4294ac2eb15, type: 3}
+  ultimateCutInUI: {fileID: 324954613}
+  ultimateCutInSound: {fileID: 8300000, guid: 0f8935fa27488419b966271745da45d8, type: 3}
+  ultimateCutInDuration: 1.5
   q2Sound: {fileID: 8300000, guid: e90471f801f2a49cd823fba35debdc54, type: 3}
   q3Sound: {fileID: 8300000, guid: ee4419b18a32f45fc9c3125a31ae0632, type: 3}
   qComboWindow: 1.25
@@ -1767,6 +1934,9 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: 9d94e02f5e62c43ee9850113db972e4d, type: 3}
   eSound: {fileID: 8300000, guid: 2ee2c8b8bac0e4818af152935a961f1a, type: 3}
   rSound: {fileID: 8300000, guid: fc9008fd321904812b0bfe2d5d1d365a, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
 --- !u!114 &1122127585
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2106,8 +2276,8 @@ GameObject:
   - component: {fileID: 1782545361}
   - component: {fileID: 1782545360}
   - component: {fileID: 1782545359}
-  - component: {fileID: 1782545362}
   - component: {fileID: 1782545363}
+  - component: {fileID: 1782545364}
   m_Layer: 0
   m_Name: MasterYi
   m_TagString: Untagged
@@ -2185,7 +2355,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 1782545362}
+  mPreview: {fileID: 1782545364}
 --- !u!4 &1782545361
 Transform:
   m_ObjectHideFlags: 0
@@ -2202,25 +2372,6 @@ Transform:
   - {fileID: 28025389}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1782545362
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1782545357}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1782545360}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: master_yi_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 1782545360}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &1782545363
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2242,6 +2393,28 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: f82a6d042daa34d549da23acbdc35194, type: 3}
   eSound: {fileID: 8300000, guid: f4876e0465e714afbbeb8b858e690ae5, type: 3}
   rSound: {fileID: 8300000, guid: 06a24f5ee67474121bc4411153ccb336, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
+--- !u!114 &1782545364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1782545357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 1782545360}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: master_yi_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 1782545360}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1 &1872097193
 GameObject:
   m_ObjectHideFlags: 0
@@ -2253,8 +2426,8 @@ GameObject:
   - component: {fileID: 1872097197}
   - component: {fileID: 1872097196}
   - component: {fileID: 1872097195}
-  - component: {fileID: 1872097198}
   - component: {fileID: 1872097199}
+  - component: {fileID: 1872097200}
   m_Layer: 0
   m_Name: Jayce
   m_TagString: Untagged
@@ -2332,7 +2505,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 1872097198}
+  mPreview: {fileID: 1872097200}
 --- !u!4 &1872097197
 Transform:
   m_ObjectHideFlags: 0
@@ -2349,25 +2522,6 @@ Transform:
   - {fileID: 1638890995}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1872097198
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1872097193}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1872097196}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: jayce_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 1872097196}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &1872097199
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2389,6 +2543,28 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: 3200ec8e0b2d642e289e819decc57770, type: 3}
   eSound: {fileID: 8300000, guid: 9ac55bb2270154dbebd30068c73f74dd, type: 3}
   rSound: {fileID: 8300000, guid: a0e4f8641a985403a9f00d8b3abde359, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
+--- !u!114 &1872097200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1872097193}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 1872097196}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: jayce_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 1872097196}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1001 &1896240865
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2478,8 +2654,8 @@ GameObject:
   - component: {fileID: 1900864115}
   - component: {fileID: 1900864114}
   - component: {fileID: 1900864113}
-  - component: {fileID: 1900864116}
   - component: {fileID: 1900864117}
+  - component: {fileID: 1900864118}
   m_Layer: 0
   m_Name: Jarvan
   m_TagString: Untagged
@@ -2557,7 +2733,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 1900864116}
+  mPreview: {fileID: 1900864118}
 --- !u!4 &1900864115
 Transform:
   m_ObjectHideFlags: 0
@@ -2574,25 +2750,6 @@ Transform:
   - {fileID: 148216196}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1900864116
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900864111}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1900864114}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: jarvan_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 1900864114}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &1900864117
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2614,6 +2771,28 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: 7bed7173d9895489c9bfd921439ede5c, type: 3}
   eSound: {fileID: 8300000, guid: d5d55b0b80f994eb6ab9de14010e9582, type: 3}
   rSound: {fileID: 8300000, guid: d7f225045594b438e83050d3adaec796, type: 3}
+  ultimateCutInUI: {fileID: 606437281}
+  ultimateCutInSound: {fileID: 8300000, guid: 0f8935fa27488419b966271745da45d8, type: 3}
+  ultimateCutInDuration: 1.5
+--- !u!114 &1900864118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900864111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 1900864114}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: jarvan_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 1900864114}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1 &1976184202
 GameObject:
   m_ObjectHideFlags: 0
@@ -2704,8 +2883,8 @@ GameObject:
   - component: {fileID: 2134001567}
   - component: {fileID: 2134001566}
   - component: {fileID: 2134001565}
-  - component: {fileID: 2134001568}
   - component: {fileID: 2134001569}
+  - component: {fileID: 2134001570}
   m_Layer: 0
   m_Name: Yasuo
   m_TagString: Untagged
@@ -2783,7 +2962,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 2134001568}
+  mPreview: {fileID: 2134001570}
 --- !u!4 &2134001567
 Transform:
   m_ObjectHideFlags: 0
@@ -2800,25 +2979,6 @@ Transform:
   - {fileID: 955709626}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2134001568
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2134001563}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 2134001566}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: yasuo_rgb
-  mDatasetName: Vuforia/LeagueCards.xml
-  mCastedBehaviour: {fileID: 2134001566}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &2134001569
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2840,9 +3000,31 @@ MonoBehaviour:
   wSound: {fileID: 8300000, guid: e68046286094543acab76d0438080430, type: 3}
   eSound: {fileID: 8300000, guid: 16a82637c867942de9c2f78c69a948f8, type: 3}
   rSound: {fileID: 8300000, guid: 4788df5b73fc34c35898d4416fe38166, type: 3}
+  ultimateCutInUI: {fileID: 0}
+  ultimateCutInSound: {fileID: 0}
+  ultimateCutInDuration: 3
   q2Sound: {fileID: 8300000, guid: b2daeeac967124bfab9668df345fe01d, type: 3}
   q3Sound: {fileID: 8300000, guid: 221d0f65c3f00470495aae88183d3501, type: 3}
   qComboWindow: 1.25
+--- !u!114 &2134001570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134001563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 2134001566}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: yasuo_rgb
+  mDatasetName: Vuforia/LeagueCards.xml
+  mCastedBehaviour: {fileID: 2134001566}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
